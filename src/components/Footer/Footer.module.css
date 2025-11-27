@@ -1,0 +1,93 @@
+.footer {
+  background-color: #0a0a0a; /* Even darker for the footer */
+  color: #888;
+  padding: 4rem 5% 2rem;
+  border-top: 1px solid #222;
+}
+
+.footerContent {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto 3rem;
+}
+
+.logoSection, .linksSection, .socialSection {
+  flex: 1;
+  min-width: 200px;
+}
+
+.logo {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.8rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  display: inline-block;
+  margin-bottom: 1rem;
+}
+
+.description {
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.linksSection h4, .socialSection h4 {
+  color: #fff;
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+}
+
+.linksSection ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.linksSection li {
+  margin-bottom: 0.8rem;
+}
+
+.linksSection a {
+  color: #888;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.linksSection a:hover {
+  color: #e50914;
+}
+
+.socialLinks {
+  display: flex;
+  gap: 1rem;
+}
+
+.socialLinks a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.2rem;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  background-color: #222;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.socialLinks a:hover {
+  background-color: #e50914;
+  color: #fff;
+}
+
+.copyright {
+  text-align: center;
+  border-top: 1px solid #222;
+  padding-top: 2rem;
+  font-size: 0.9rem;
+}

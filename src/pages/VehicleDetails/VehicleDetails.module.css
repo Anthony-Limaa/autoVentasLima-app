@@ -1,0 +1,73 @@
+.details {
+  padding: 4rem 5%;
+  background-color: #1a1a1a;
+  color: #fff;
+  min-height: 80vh;
+}
+
+.backButton {
+  background: none;
+  border: 1px solid #444;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  margin-bottom: 2rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.backButton:hover {
+  background-color: #333;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  background-color: #222; /* Add a background to the content area */
+  padding: 2rem;
+  border-radius: 8px;
+}
+
+.imageGallery img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.info h1 {
+  font-size: 3.5rem; /* Increase font size */
+  margin: 0 0 1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.price {
+  font-size: 2rem;
+  color: #e50914;
+  margin-bottom: 2rem;
+}
+
+.specs h2 {
+  font-size: 1.8rem;
+  border-bottom: 2px solid #e50914;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.specs ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Two-column layout for specs */
+  gap: 1rem;
+}
+
+.specs li {
+  font-size: 1.1rem;
+  padding: 0.8rem;
+  background-color: #333;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+}
